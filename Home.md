@@ -38,5 +38,5 @@
 
 > 由于微信接口的要求所有开发和测试都需要线上服务器支持，不仅需要花费大量时间还要花费一定的经济资源，如本项目有助于您的开发还望资助一二。
 
-> 
+> ![支付宝](https://raw.githubusercontent.com/wiki/tttlkkkl/wcdf/pay.jpg) ![微信](https://raw.githubusercontent.com/wiki/tttlkkkl/wcdf/pay.png) 
 
