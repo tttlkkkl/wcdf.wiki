@@ -1,5 +1,15 @@
-* [说明](explain)
-* [系统需求](system_requirements)
-* [系统架构](system_framework)
-* [配置](config)
-* [编码规范](coding_standard)
+> linux CentOS ubuntu
+
+> nginx >=1.4.7以上版本
+
+> PHP >= 5.5
+
+> swoole 1.8.x
+
+> yaf >=2.3.4 如果是PHP7建议使用最新yaf版本3.0.4
+
+> SeasLog>=1.6.2
+
+> redis 3.0.3
+
+>  mariaDB 10.1.17
