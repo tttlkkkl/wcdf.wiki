@@ -6,7 +6,7 @@
 * [编码规范](coding_standard)
 
 ###系统组件
-* [...ORM](orm)
+* [ORM](orm)
 * [...授权连接组件](connect)
 * [x文件服务组件](file_service_component)
 * [x消息服务组件](message)
