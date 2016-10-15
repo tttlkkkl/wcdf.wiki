@@ -5,6 +5,7 @@
 extension=swoole.so
 extension=yaf.so
 extension=yar.so
+extension=redis.so
 yaf.use_namespace=1;
 yaf.environ=dev;
 
